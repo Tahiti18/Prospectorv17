@@ -1,0 +1,7 @@
+{
+  "name": "Prospector Lead Intelligence Engine",
+  "description": "A professional-grade prospecting and outreach tool for high-ticket AI transformation agencies.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
